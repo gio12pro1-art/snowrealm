@@ -1,0 +1,18 @@
+{
+  "type": "snowrealm:snow_realm",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "snowrealm:snowy_night",
+      "features": false,
+      "lakes": false,
+      "structure_overrides": [],
+      "layers": [
+        { "block": "minecraft:bedrock", "height": 1 },
+        { "block": "minecraft:stone", "height": 5 },
+        { "block": "minecraft:dirt", "height": 2 },
+        { "block": "minecraft:snow_block", "height": 1 }
+      ]
+    }
+  }
+}

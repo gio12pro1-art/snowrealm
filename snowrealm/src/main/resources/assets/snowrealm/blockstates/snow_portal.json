@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "snowrealm:block/snow_portal"
+    }
+  }
+}

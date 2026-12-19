@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/cube_bottom_top",
-  "textures": {
-    "bottom": "minecraft:block/packed_ice",
-    "top": "minecraft:block/sea_lantern",
-    "side": "minecraft:block/blue_ice"
-  }
-}
